@@ -1,0 +1,2 @@
+# Optional Windows host bytecode compiler, matching MicroPython 1.29 on Pico W.
+mpy-cross==1.29.0.post2

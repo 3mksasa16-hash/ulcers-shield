@@ -1,0 +1,53 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv311/
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# PlatformIO / firmware
+.pio/
+firmware/.pio/
+
+# Databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+data/sqlite/*
+data/reports/*
+data/exports/*
+data/ml/*
+data/models/*
+data/public/
+data/derived/
+!data/sqlite/README.md
+!data/reports/README.md
+!data/exports/README.md
+
+# Logs
+*.log
+logs/
+
+# Secrets and local environment
+.env
+.env.*
+*.secret
+secrets/
+firmware/pico_w/config_local.py
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+!/.env.example
+
+data/external/

@@ -1,0 +1,8 @@
+{
+  "mode": "application",
+  "status": "measurement_failed",
+  "reason": "Initial parent expected JSON on every stdout line; real application HTTP logging caused JSONDecodeError and closed the pipe. No reliable timing values were retained for this attempt. The stderr traceback is retained. No production fix had been made.",
+  "numeric_result": null,
+  "counted_as_pass": false,
+  "recovery": "Logger-safe prefixed event capture was added to the harness before collecting the three declared application-mode trials in before-application. Five router-mode baseline trials were already complete and are retained."
+}

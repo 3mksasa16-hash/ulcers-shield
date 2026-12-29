@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-19",
+  "pytest_command": ".venv311/Scripts/python.exe -m pytest tests/backend/test_ml_inference_latency.py tests/backend/test_api.py tests/backend/test_system_phase7.py tests/backend/test_ml_pipeline.py::test_live_and_offline_same_feature_stream_and_v1_requires_session tests/backend/test_ml_pipeline.py::test_historical_model_is_incompatible_without_modification tests/backend/test_ml_readiness_phase6.py::test_pending_training_and_historical_inference_fail_closed -q",
+  "pytest": {
+    "exit_code": 0,
+    "passed": 26,
+    "warnings": 15,
+    "seconds": 8.58,
+    "transcript": "focused-tests.log"
+  },
+  "ruff_command": ".venv311/Scripts/python.exe -m ruff check backend/app/services/ml_inference.py scripts/test/measure_latency_followup.py tests/backend/test_ml_inference_latency.py",
+  "ruff_exit_code": 0,
+  "format_check_exit_code": 0,
+  "git_diff_check_exit_code": 0,
+  "database_isolation": "tests/conftest.py selects in-memory SQLite before backend imports; harness workers verify owned temporary engine before writes",
+  "training_performed": false,
+  "original_benchmark_after_command": ".venv311/Scripts/python.exe -m scripts.test.measure_software_phase7 <new-temporary-output-directory> --date 2026-10-19 --samples 40",
+  "diagnostic_profile_scope": "Separate before-fix worker with endpoint-thread artifact-inspection profile; no after-fix profiling included in primary values"
+}

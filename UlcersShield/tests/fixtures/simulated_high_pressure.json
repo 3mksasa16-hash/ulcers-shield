@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "packetType": "telemetry",
+  "deviceId": "pico2w-01",
+  "sequenceNumber": 1,
+  "pressureSensors": [
+    { "sensorId": "P1", "zone": "upper_left", "raw": 3400, "filtered": 0.83, "status": "high" },
+    { "sensorId": "P2", "zone": "upper_right", "raw": 2800, "filtered": 0.68, "status": "elevated" },
+    { "sensorId": "P3", "zone": "lower_left", "raw": 3600, "filtered": 0.88, "status": "high" },
+    { "sensorId": "P4", "zone": "lower_right", "raw": 1600, "filtered": 0.39, "status": "normal" }
+  ],
+  "temperature": { "available": true, "celsius": 28.1 },
+  "system": { "deviceState": "monitoring", "wifiRssi": -55, "uptimeSeconds": 60, "faults": [], "mode": "SIMULATION" }
+}

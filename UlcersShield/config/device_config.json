@@ -1,0 +1,39 @@
+﻿{
+  "schemaVersion": "1.0",
+  "device": {
+    "hardwareBoard": "Raspberry Pi Pico W",
+    "hardwareStatus": "planned_not_available",
+    "pressureSensorCount": 4,
+    "temperatureSensor": "DHT11_OPTIONAL",
+    "communication": "Wi-Fi",
+    "physicalVerification": "Not physically verified because the Raspberry Pi Pico W is not currently available."
+  },
+  "sensingDesign": {
+    "requiredAnalogChannels": 4,
+    "availableExternalAdcInputs": 3,
+    "adcSolutionStatus": "team_confirmation_required",
+    "recommendedOption": "external_four_channel_adc",
+    "candidate": "ADS1115; recommendation only, not selected or obtained",
+    "pinAssignments": null,
+    "decisionRecord": "docs/decisions/adc_four_sensor_pico_w.md"
+  },
+  "telemetry": {
+    "implementedSchemaVersion": "1.0",
+    "collectionSchemaVersion": "2.0",
+    "collectionContract": "docs/telemetry_contract_pico_w.md",
+    "collectionIntegrationStatus": "implemented_backend_prepared_micropython_unavailable_acquisition"
+  },
+  "sampling": {
+    "sensorReadIntervalMs": 500,
+    "telemetryPublishIntervalMs": 5000,
+    "heartbeatIntervalMs": 15000
+  },
+  "calibration": {
+    "source": "firmware_or_backend_managed",
+    "dataFile": "config/calibration_data.json",
+    "status": "unverified",
+    "runtimeUnit": "normalized",
+    "runtimeCalibrated": false,
+    "notes": "Experimental reference data is preserved, but the supplied ADC-to-kPa points are non-monotonic. No kPa conversion is active."
+  }
+}

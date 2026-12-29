@@ -1,0 +1,17 @@
+﻿sequenceDiagram
+    participant Sensors as Four Velostat sensors
+    participant ADC as ADC solution pending confirmation
+    participant Pico as Planned Pico W acquisition and filtering
+    participant API as FastAPI Backend
+    participant DB as SQLite
+    participant UI as Dashboard
+
+    Note over Pico,API: Planned v2 integration; no Pico W hardware verification
+    Sensors->>ADC: Four analog signals
+    ADC->>Pico: Native raw codes
+    Pico->>Pico: Validate, filter, normalize 0-1
+    Pico->>API: Planned Wi-Fi telemetry after Phase 3 integration
+    API->>API: Validate, run RiskEngine and AI advisory classification
+    API->>DB: Store sensor, risk, ML, logs, alerts
+    UI->>API: Poll monitoring endpoints
+    API->>UI: Physical readings, estimated map, separate pressure-risk outputs

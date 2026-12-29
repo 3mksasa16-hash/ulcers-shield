@@ -1,0 +1,50 @@
+﻿classDiagram
+    class PressureSensor {
+        sensorId
+        zone
+        rawValue
+        filteredValue
+    }
+    class TemperatureSensor {
+        available
+        celsius
+    }
+    class RiskEngine {
+        pressureScore
+        durationScore
+        temperatureScore
+        movementScore
+        overallRiskScore
+    }
+    class TelemetryPacket {
+        schemaVersion
+        deviceId
+        sequenceNumber
+        timestamp
+    }
+    class Device {
+        deviceUid
+        firmwareVersion
+        connectionStatus
+    }
+    class Patient {
+        displayName
+        externalReference
+    }
+    class Alert {
+        type
+        severity
+        status
+    }
+    class Report {
+        reportType
+        status
+    }
+
+    PressureSensor --> RiskEngine
+    TemperatureSensor --> RiskEngine
+    RiskEngine --> TelemetryPacket
+    Device --> TelemetryPacket
+    Patient --> Alert
+    Device --> Alert
+    Patient --> Report
