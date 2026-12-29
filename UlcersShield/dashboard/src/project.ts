@@ -1,2 +1,0 @@
-export const PROJECT_DESCRIPTION = 'Ulcers Shield is an assistive monitoring prototype that uses four physical pressure sensors, wireless communication, AI-based pressure-risk classification, and real-time alerts to identify potentially harmful sustained-pressure conditions.';
-export const OUTPUT_SEMANTICS = 'LOW, MEDIUM, HIGH, and EMERGENCY describe controlled prototype pressure-risk conditions. They do not represent medical diagnoses or confirmed tissue injury.';

@@ -1,8 +1,0 @@
-﻿pytest
-pytest-asyncio
-jsonschema>=4.18,<5
-rfc3339-validator>=0.1.4,<1
-httpx
-ruff
-mypy
-matplotlib>=3.8
