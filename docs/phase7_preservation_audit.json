@@ -1,0 +1,400 @@
+{
+  "date": "2026-10-07",
+  "protected_files": 64,
+  "matching_files": 63,
+  "changed_files": [
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\sqlite\\ulcers_shield.db",
+      "before": "990590329DD38167D7DEB2F4210BF5074ED02E97F6A4F96AE21CC90A4E898927",
+      "after": "96EAF40B4144F33EB3648012A6FC6D4795EDE8EAF94497361A007EB64BF5E5B7",
+      "matched": false
+    }
+  ],
+  "working_database_left_intact_after_preservation": true,
+  "originals": [
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\README.md",
+      "before": "48A0FB86B70CC9176B3310EE9499F9051AEA6E7A647C80F5AEA13F3096DBD567",
+      "after": "48A0FB86B70CC9176B3310EE9499F9051AEA6E7A647C80F5AEA13F3096DBD567",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\derived\\phase4_pmd_four_regions\\ATTRIBUTION.md",
+      "before": "52C73CAB74392FCA9E2D50AF00FA519653D0BBAB72F69032803F22F60E8AE560",
+      "after": "52C73CAB74392FCA9E2D50AF00FA519653D0BBAB72F69032803F22F60E8AE560",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\derived\\phase4_pmd_four_regions\\four_regions.csv",
+      "before": "BCA0152B498A047682FD9AA7C2531B5EAEAA2551FB11CB60C5A3D2950BEB591E",
+      "after": "BCA0152B498A047682FD9AA7C2531B5EAEAA2551FB11CB60C5A3D2950BEB591E",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\derived\\phase4_pmd_four_regions\\four_regions.jsonl",
+      "before": "D294A4F1B4B42E9CD81086CC73C374C65A0473941C3C10E59F689E147314A81B",
+      "after": "D294A4F1B4B42E9CD81086CC73C374C65A0473941C3C10E59F689E147314A81B",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\derived\\phase4_pmd_four_regions\\manifest.json",
+      "before": "75A852993622EC37EBA698C7EA355CEC50F2CDA70363D8F04103D3B38D05870B",
+      "after": "75A852993622EC37EBA698C7EA355CEC50F2CDA70363D8F04103D3B38D05870B",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\exports\\README.md",
+      "before": "35F02E52648E089927D4904C8CE4ACA09511BAE20E9B0B30D55E67C2F5102F32",
+      "after": "35F02E52648E089927D4904C8CE4ACA09511BAE20E9B0B30D55E67C2F5102F32",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\ml\\simulation_dataset.csv",
+      "before": "396CD8710AE41E328D3827BAAE8D234104DE9F9D2A73BBE452074D7D0101B4C0",
+      "after": "396CD8710AE41E328D3827BAAE8D234104DE9F9D2A73BBE452074D7D0101B4C0",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\models\\latest_evaluation.json",
+      "before": "1D00ACBA6DEB5078605CC20B037FE037AECDDF6718E93817123B5F2D07E6B129",
+      "after": "1D00ACBA6DEB5078605CC20B037FE037AECDDF6718E93817123B5F2D07E6B129",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\models\\latest_model.joblib",
+      "before": "ABFF181CA3DCAF8CAC02FD2DE3D47813E58A964AD7210613F3AC6FA1E0F2E8F2",
+      "after": "ABFF181CA3DCAF8CAC02FD2DE3D47813E58A964AD7210613F3AC6FA1E0F2E8F2",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\public\\physionet_pmd_1_0_0_sample\\download_manifest.json",
+      "before": "9EDF305BA86628961A07C1DB9B29F01F990745680AA4DD44FEAA38A1F8A77C30",
+      "after": "9EDF305BA86628961A07C1DB9B29F01F990745680AA4DD44FEAA38A1F8A77C30",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\public\\physionet_pmd_1_0_0_sample\\experiment-info.docx",
+      "before": "49C53E0AC6DAD1B2A3F04D3758EC29875461BFF6ED0B18ADEBC4C8ABFE11F21A",
+      "after": "49C53E0AC6DAD1B2A3F04D3758EC29875461BFF6ED0B18ADEBC4C8ABFE11F21A",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\public\\physionet_pmd_1_0_0_sample\\license.html",
+      "before": "9A6E5023CE705B12C77B00B2CA807E2A3B7D2902B7D6650E7BDD695A21B88A09",
+      "after": "9A6E5023CE705B12C77B00B2CA807E2A3B7D2902B7D6650E7BDD695A21B88A09",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\public\\physionet_pmd_1_0_0_sample\\SHA256SUMS.txt",
+      "before": "EF1511CD7DFDE50B2C2438022AB486C264AD93E93263A63852A3A9884D086262",
+      "after": "EF1511CD7DFDE50B2C2438022AB486C264AD93E93263A63852A3A9884D086262",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\public\\physionet_pmd_1_0_0_sample\\experiment-i\\S1\\1.txt",
+      "before": "9B67BD23C0E07C4FBA2100DFF137DFE9045D18AA508F61A25EC6EF02433ADF29",
+      "after": "9B67BD23C0E07C4FBA2100DFF137DFE9045D18AA508F61A25EC6EF02433ADF29",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\reports\\README.md",
+      "before": "69046DCC5D5A624760620E102806BFFF55153C130B2B529BA9971592C1544F4A",
+      "after": "69046DCC5D5A624760620E102806BFFF55153C130B2B529BA9971592C1544F4A",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\samples\\README.md",
+      "before": "6931FEFC1703C9E3807CDC4F36EE77FB532DA61B08C786D0D47918B292222B3F",
+      "after": "6931FEFC1703C9E3807CDC4F36EE77FB532DA61B08C786D0D47918B292222B3F",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\sqlite\\alembic_ml_validation_20260822181020.db",
+      "before": "FBD12159395C8FE567A0F4C93D21C7FA3B03890C84F0335C745E7446D0574DE7",
+      "after": "FBD12159395C8FE567A0F4C93D21C7FA3B03890C84F0335C745E7446D0574DE7",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\sqlite\\alembic_validation_20260822032103.db",
+      "before": "59A9DE463F0BE7254A44B2504252B79F9B7417CFDE81A1CBF4C4C6593A4CCA65",
+      "after": "59A9DE463F0BE7254A44B2504252B79F9B7417CFDE81A1CBF4C4C6593A4CCA65",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\sqlite\\battery_removal_validation.db",
+      "before": "A67A393ABE2F00A2201CC73E31B8E66A24279BBC98A11027CE3A27A0C2D0E87B",
+      "after": "A67A393ABE2F00A2201CC73E31B8E66A24279BBC98A11027CE3A27A0C2D0E87B",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\sqlite\\final_alembic_validation_20260822191528.db",
+      "before": "FBD12159395C8FE567A0F4C93D21C7FA3B03890C84F0335C745E7446D0574DE7",
+      "after": "FBD12159395C8FE567A0F4C93D21C7FA3B03890C84F0335C745E7446D0574DE7",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\sqlite\\README.md",
+      "before": "6091A1A99ED5AD2750FAC31963AF756808EE492F226FB7D39B1319C9DD1EAB8E",
+      "after": "6091A1A99ED5AD2750FAC31963AF756808EE492F226FB7D39B1319C9DD1EAB8E",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\data\\sqlite\\ulcers_shield.db",
+      "before": "990590329DD38167D7DEB2F4210BF5074ED02E97F6A4F96AE21CC90A4E898927",
+      "after": "96EAF40B4144F33EB3648012A6FC6D4795EDE8EAF94497361A007EB64BF5E5B7",
+      "matched": false
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\api.md",
+      "before": "72116A6E1038014FCC70C9093F9DA25270B9C009B71B2858671CD9F689F8A354",
+      "after": "72116A6E1038014FCC70C9093F9DA25270B9C009B71B2858671CD9F689F8A354",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\architecture.md",
+      "before": "1108FA902B4568A9BDB406DE51CA9E6002184A811A6AADB36441FBDCAC13CD88",
+      "after": "1108FA902B4568A9BDB406DE51CA9E6002184A811A6AADB36441FBDCAC13CD88",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\calibration.md",
+      "before": "4ADBEEDC083BD1820BBED921F3B18F775185570E262B8990C8E4BA6C132B8764",
+      "after": "4ADBEEDC083BD1820BBED921F3B18F775185570E262B8990C8E4BA6C132B8764",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\calibration_audit_phase4.md",
+      "before": "BC1979B0EA3BD0744832C292B940D834CC6AD2B2D7E64A556CF16BA2E8A595F4",
+      "after": "BC1979B0EA3BD0744832C292B940D834CC6AD2B2D7E64A556CF16BA2E8A595F4",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\calibration_procedure_p1_p4.md",
+      "before": "0B65E55EC20A668FAD0167B0544B93C702775F3D07C3C9072BB0AF7C42D9BDB9",
+      "after": "0B65E55EC20A668FAD0167B0544B93C702775F3D07C3C9072BB0AF7C42D9BDB9",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\coding_standards.md",
+      "before": "7685FA8F69E87A96325FDDF65A545F65A80B0FD15632795E4E48A03C8173502D",
+      "after": "7685FA8F69E87A96325FDDF65A545F65A80B0FD15632795E4E48A03C8173502D",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\database.md",
+      "before": "C78008F758DDE65D65E298F131A59B726E4FF23D8CCAA70E4CA7F4C76988CE99",
+      "after": "C78008F758DDE65D65E298F131A59B726E4FF23D8CCAA70E4CA7F4C76988CE99",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\dataset_preparation_phase4.md",
+      "before": "81201BD74239EB77630F20EDE956A07B877AA7561C4F22285EDC83C1EF570C82",
+      "after": "81201BD74239EB77630F20EDE956A07B877AA7561C4F22285EDC83C1EF570C82",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\decisions.md",
+      "before": "09C1AAFE0BBD14B4C2969084AC6213B021BA63139B3EB6B13E3E69272E5D44AE",
+      "after": "09C1AAFE0BBD14B4C2969084AC6213B021BA63139B3EB6B13E3E69272E5D44AE",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\deployment.md",
+      "before": "67189D15242E5103380381C799102A602AB4EE9F16C205B78284B2FE1432A0BA",
+      "after": "67189D15242E5103380381C799102A602AB4EE9F16C205B78284B2FE1432A0BA",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\development_roadmap.md",
+      "before": "02C4591CD9F27A03A4995BED95C0DBF8296793C72C5581E348913E4EBF2CB922",
+      "after": "02C4591CD9F27A03A4995BED95C0DBF8296793C72C5581E348913E4EBF2CB922",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\ml_policy_phase5.md",
+      "before": "07346DCFDDC01C189D8A807D21500EDFA44BBB3715EE2BEE123F4F9A59A155BC",
+      "after": "07346DCFDDC01C189D8A807D21500EDFA44BBB3715EE2BEE123F4F9A59A155BC",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\model_status.md",
+      "before": "C4F4EEE727EA3BD3BCE42C459E57A9035B63E215EB50AD4ED7A92883BFE6F630",
+      "after": "C4F4EEE727EA3BD3BCE42C459E57A9035B63E215EB50AD4ED7A92883BFE6F630",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase2_report.md",
+      "before": "EF7E76BD369FEE2A92C060B21EB4B7F2E54B81EB6E3BEFE084EBD034680F91A3",
+      "after": "EF7E76BD369FEE2A92C060B21EB4B7F2E54B81EB6E3BEFE084EBD034680F91A3",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase3_report.md",
+      "before": "AEA5866CC378C243332158D8EB4E9631FB48DCECA5F61ED790956386F6F6B9B6",
+      "after": "AEA5866CC378C243332158D8EB4E9631FB48DCECA5F61ED790956386F6F6B9B6",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase4_report.md",
+      "before": "65D81E0988E38C7B634372E6A80176730970C2611119B9257EF299BEB19DC3ED",
+      "after": "65D81E0988E38C7B634372E6A80176730970C2611119B9257EF299BEB19DC3ED",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase5_report.md",
+      "before": "BFDB066AD2A5C22842DDD694DD3EDA5249BB856ED115EED28ABAFA8A5E37F35B",
+      "after": "BFDB066AD2A5C22842DDD694DD3EDA5249BB856ED115EED28ABAFA8A5E37F35B",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase6_readiness.json",
+      "before": "5DA3D6B48C4A523342AD12A7AEB51C2C95558D048BB12B874BFA5DA5E1A88121",
+      "after": "5DA3D6B48C4A523342AD12A7AEB51C2C95558D048BB12B874BFA5DA5E1A88121",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase6_report.md",
+      "before": "37BC832DDB265DF3F2E71635F7B525DC0607BAF80B1F4CDCF5ABFB19CBF33476",
+      "after": "37BC832DDB265DF3F2E71635F7B525DC0607BAF80B1F4CDCF5ABFB19CBF33476",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\requirements.md",
+      "before": "A6DE4D6859C9D79519925A169948E4DA5659AB4E2BA520E5B3F6B816E4E94326",
+      "after": "A6DE4D6859C9D79519925A169948E4DA5659AB4E2BA520E5B3F6B816E4E94326",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\session_collection.md",
+      "before": "7B5FB99FD690F61D8C45AE6DF00FC46FB83A960D6855AD8A522476F16F399D87",
+      "after": "7B5FB99FD690F61D8C45AE6DF00FC46FB83A960D6855AD8A522476F16F399D87",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\telemetry_contract_pico_w.md",
+      "before": "42B5AB4C50B53E70878EA4F96D6FB8B977D8F869B2058BC8B994D0863F2AA799",
+      "after": "42B5AB4C50B53E70878EA4F96D6FB8B977D8F869B2058BC8B994D0863F2AA799",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\testing.md",
+      "before": "C248D65FA841D39FEFC022CC35A19B96C4086D560763F69C6ECDE040CD08F68A",
+      "after": "C248D65FA841D39FEFC022CC35A19B96C4086D560763F69C6ECDE040CD08F68A",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\contracts\\phase4_public_regions.schema.json",
+      "before": "9066CCEF0EDA3A523525722FF6E1CC75000772F197A252A018504B11EA70B1CC",
+      "after": "9066CCEF0EDA3A523525722FF6E1CC75000772F197A252A018504B11EA70B1CC",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\contracts\\phase4_session_preparation.schema.json",
+      "before": "1A096586709FB58A443C613430E33319C2A54DA66EC561BDB93D3BD8789CF219",
+      "after": "1A096586709FB58A443C613430E33319C2A54DA66EC561BDB93D3BD8789CF219",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\contracts\\pico_w_telemetry.example.json",
+      "before": "251D93CD8CBA7F34D6E62934B6B2BE0B5480F0653112A9ABC122AD76E0EF328A",
+      "after": "251D93CD8CBA7F34D6E62934B6B2BE0B5480F0653112A9ABC122AD76E0EF328A",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\contracts\\pico_w_telemetry.schema.json",
+      "before": "5BF1692CF0ADB1C618CB80EA98E3222447FF51FBCC5BF6FED259334E708F6F7A",
+      "after": "5BF1692CF0ADB1C618CB80EA98E3222447FF51FBCC5BF6FED259334E708F6F7A",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\decisions\\adc_four_sensor_pico_w.md",
+      "before": "66C222DB05F43D75502A789C4D582CDEB557B0E95C87C254922CA39E5DC2AA15",
+      "after": "66C222DB05F43D75502A789C4D582CDEB557B0E95C87C254922CA39E5DC2AA15",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\diagrams\\class_diagram.mmd",
+      "before": "6C91CA6639862996E872A26B98F1FE84910C486E5BD8A0543CA225DC0ADC4A60",
+      "after": "6C91CA6639862996E872A26B98F1FE84910C486E5BD8A0543CA225DC0ADC4A60",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\diagrams\\communication.mmd",
+      "before": "7B54943F8F4626E38CFFF787B46C94791227C52C2FDF7E1DF936E7B62612249F",
+      "after": "7B54943F8F4626E38CFFF787B46C94791227C52C2FDF7E1DF936E7B62612249F",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\diagrams\\database_er.mmd",
+      "before": "4750A69DF8289229F81BD908F6BBC3E80BCAA512623F4910998EA233AB2E8063",
+      "after": "4750A69DF8289229F81BD908F6BBC3E80BCAA512623F4910998EA233AB2E8063",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\diagrams\\data_flow.mmd",
+      "before": "6AA68F73E6B2759B44C14AA8D9C40AD4880F33C1C562A94F93181AD1E618749F",
+      "after": "6AA68F73E6B2759B44C14AA8D9C40AD4880F33C1C562A94F93181AD1E618749F",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\diagrams\\sequence_monitoring.mmd",
+      "before": "130720FF24C628F2CBFDAE35018EFF86551F60378D7AF36585AC55661EB91ABC",
+      "after": "130720FF24C628F2CBFDAE35018EFF86551F60378D7AF36585AC55661EB91ABC",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\diagrams\\state_monitoring.mmd",
+      "before": "0AA6F9DE63BB1CED9D6A113A157BA008AC87F56ECA46B38A5B139B3CDDAFA6D7",
+      "after": "0AA6F9DE63BB1CED9D6A113A157BA008AC87F56ECA46B38A5B139B3CDDAFA6D7",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\diagrams\\system_architecture.mmd",
+      "before": "EB51BB5B1A5A8AD11654D11F04DEC1221760F50F9BEF8D94F27524FE82602F15",
+      "after": "EB51BB5B1A5A8AD11654D11F04DEC1221760F50F9BEF8D94F27524FE82602F15",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\config\\calibration_data.json",
+      "before": "1A6D19A698C13DFC617E18DF107CA9ED64617FAA2B913CD4557F8589E2A55440",
+      "after": "1A6D19A698C13DFC617E18DF107CA9ED64617FAA2B913CD4557F8589E2A55440",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\config\\constants.py",
+      "before": "82B49CB45FDDE3043021445096D793A1DAE26C54118BC8F923A77261F896998E",
+      "after": "82B49CB45FDDE3043021445096D793A1DAE26C54118BC8F923A77261F896998E",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\config\\device_config.json",
+      "before": "2D8FD1A46CFD23AD3B3E57BFDA9DF59B2C4C9BF70E47710716B3A101C395CEBA",
+      "after": "2D8FD1A46CFD23AD3B3E57BFDA9DF59B2C4C9BF70E47710716B3A101C395CEBA",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\config\\network.json",
+      "before": "9B9B3C947828F4A2DA5E5802F90A2FA680FDC4257DBEACB1DC711F77C3F8D21D",
+      "after": "9B9B3C947828F4A2DA5E5802F90A2FA680FDC4257DBEACB1DC711F77C3F8D21D",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\config\\README.md",
+      "before": "37F6FEBB5AACCF23A912CA662DC099351C13A77C85D96D77957A5A6F111BDF4C",
+      "after": "37F6FEBB5AACCF23A912CA662DC099351C13A77C85D96D77957A5A6F111BDF4C",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\config\\settings.py",
+      "before": "C604558BD221C57BF7ACC3B94D5EA74356B3019271CF956C917D5042DD194904",
+      "after": "C604558BD221C57BF7ACC3B94D5EA74356B3019271CF956C917D5042DD194904",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\config\\thresholds.json",
+      "before": "F7DEBC3EBDCC967DAB23F5CB0E57C5F8313A6A9CCA055B38CA5B7813DE898C8E",
+      "after": "F7DEBC3EBDCC967DAB23F5CB0E57C5F8313A6A9CCA055B38CA5B7813DE898C8E",
+      "matched": true
+    }
+  ]
+}

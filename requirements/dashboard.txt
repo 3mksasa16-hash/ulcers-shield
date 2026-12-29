@@ -1,0 +1,2 @@
+﻿React, TypeScript, Vite, React Router, Recharts, and Tailwind CSS are managed through dashboard/package.json.
+This file records the approved frontend stack for documentation symmetry only.

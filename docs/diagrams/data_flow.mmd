@@ -1,0 +1,15 @@
+﻿flowchart TD
+    %% Planned acquisition; existing backend and dashboard remain implemented.
+    Sensors[Four analog Velostat sensors P1-P4] --> ADC[ADC solution awaiting confirmation]
+    ADC --> Pico[Planned Raspberry Pi Pico W]
+    DHT[Optional DHT11] --> Pico
+    Pico --> WiFi[Planned Wi-Fi telemetry]
+    WiFi --> Transport[Local backend or approved bridge]
+    Transport --> Processing[Database and signal processing]
+    Processing --> Risk[Deterministic RiskEngine]
+    Processing --> AI[AI advisory pressure-risk classification]
+    Processing --> Map[Estimated pressure distribution]
+    Risk --> Dashboard[Implemented dashboard]
+    AI --> Dashboard
+    Map --> Dashboard
+    Dashboard --> Alerts[Visual and optional sound alerts]

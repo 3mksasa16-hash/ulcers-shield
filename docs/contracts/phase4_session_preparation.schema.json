@@ -1,0 +1,45 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "dataset_source": {
+      "enum": [
+        "own_hardware_declared",
+        "simulation"
+      ],
+      "title": "Dataset Source",
+      "type": "string"
+    },
+    "quality_policy": {
+      "const": "phase4.strict.v1",
+      "title": "Quality Policy",
+      "type": "string"
+    },
+    "selected_for_ml_preparation": {
+      "title": "Selected For Ml Preparation",
+      "type": "boolean"
+    },
+    "exclusion_reasons": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Exclusion Reasons",
+      "type": "array"
+    },
+    "original_csv_row": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Original Csv Row",
+      "type": "object"
+    }
+  },
+  "required": [
+    "dataset_source",
+    "quality_policy",
+    "selected_for_ml_preparation",
+    "exclusion_reasons",
+    "original_csv_row"
+  ],
+  "title": "PreparedSessionRecord",
+  "type": "object"
+}

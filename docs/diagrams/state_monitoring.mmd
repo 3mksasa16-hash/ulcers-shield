@@ -1,0 +1,10 @@
+stateDiagram-v2
+    %% Planned Pico W monitoring states; firmware not yet implemented.
+    [*] --> Booting
+    Booting --> Monitoring: ADC solution initialized
+    Monitoring --> ElevatedRisk: controlled pressure-risk condition
+    ElevatedRisk --> Monitoring: pressure recovers
+    Monitoring --> Offline: Wi-Fi unavailable
+    Offline --> Monitoring: connection restored
+    Monitoring --> Fault: sensor or ADC fault
+    Fault --> Monitoring: readings valid again

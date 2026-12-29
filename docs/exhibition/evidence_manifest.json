@@ -1,0 +1,539 @@
+{
+  "version": "phase8.documentation.evidence.v1",
+  "documentation_review_date": "2026-10-18",
+  "measurement_date": "2026-10-07",
+  "purpose": "local evidence index; documentation preparation, not exhibition readiness",
+  "application_tests_rerun": false,
+  "database_connections_opened": false,
+  "artifacts": [
+    {
+      "path": "docs/phase3_report.md",
+      "sha256": "aea5866cc378c243332158d8eb4e9631fb48dceca5f61ed790956386f6f6b9b6",
+      "size": 13919,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase4_report.md",
+      "sha256": "65d81e0988e38c7b634372e6a80176730970c2611119b9257ef299beb19dc3ed",
+      "size": 15243,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase5_report.md",
+      "sha256": "bfdb066ad2a5c22842ddd694dd3eda5249bb856ed115eed28abafa8a5e37f35b",
+      "size": 18044,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase6_report.md",
+      "sha256": "37bc832ddb265df3f2e71635f7b525dc0607baf80b1f4cdcf5abfb19cbf33476",
+      "size": 15089,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_report.md",
+      "sha256": "084b3fa18b011b1317560c533c5f663afb643f344c4d4638d5e997efe52d4b4f",
+      "size": 14631,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/ml_policy_phase5.md",
+      "sha256": "07346dcfddc01c189d8a807d21500edfa44bbb3715ee2bee123f4f9a59a155bc",
+      "size": 16559,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase6_readiness.json",
+      "sha256": "5da3d6b48c4a523342ad12a7aeb51c2c95558d048bb12b874bfa5da5e1a88121",
+      "size": 6864,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/calibration_audit_phase4.md",
+      "sha256": "bc1979b0ea3bd0744832c292b940d834cc6ad2b2d7e64a556cf16ba2e8a595f4",
+      "size": 5540,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/calibration_procedure_p1_p4.md",
+      "sha256": "0b65e55ec20a668fad0167b0544b93c702775f3d07c3c9072bb0af7c42d9bdb9",
+      "size": 7562,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/decisions/adc_four_sensor_pico_w.md",
+      "sha256": "66c222db05f43d75502a789c4d582cdeb557b0e95c87c254922ca39e5dc2aa15",
+      "size": 3451,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_database_incident.md",
+      "sha256": "9dd5501d3a2b2ca3eab4fe2312bcc790b3cf41fede41bc1ef866780ba5e7470b",
+      "size": 6076,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_database_incident.json",
+      "sha256": "cc26e2c60eaa9ac53a3e4e21940eda23385b2b7b7a5bc4d2e280ac98c6de061f",
+      "size": 80088,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_preservation_audit.json",
+      "sha256": "31909b240e7dc7a76e0568be8afc43da0c4191cae8ca8cee7df90b70a77f89a1",
+      "size": 19320,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "config/calibration_data.json",
+      "sha256": "1a6d19a698c13dfc617e18df107ca9ed64617faa2b913cd4557f8589e2a55440",
+      "size": 753,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "arduino/UlcersShield_ESP32/calibration.h",
+      "sha256": "8926ec808d874f099a243ba502cf8d167c4f3e42ecd671013b049b616ca6c06a",
+      "size": 703,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "firmware/pico_w/acquisition.py",
+      "sha256": "6708599319fc6a3f967a20902fbd40483da5a708d655c8afce0e8a29c8708187",
+      "size": 1205,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "firmware/pico_w/telemetry.py",
+      "sha256": "0c86ee903ef96a4b90af60acc463a444298b3f3d99d203beb6bcc4e758f9e9f1",
+      "size": 3166,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "firmware/pico_w/transport.py",
+      "sha256": "25e84cf2495f388f6d3bf09e851d21b015067343c3c70e88f1627701701de422",
+      "size": 3064,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "firmware/pico_w/main.py",
+      "sha256": "a4170915cc3ff4a17feac474cb4614a6a538f53c518ceeb08345e2811eec0f16",
+      "size": 2417,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "requirements/pico_w.txt",
+      "sha256": "bb2f61092faf885cc01d8508ab5a74ec46f1e8b0cfcc61daa4457f717a428113",
+      "size": 104,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "scripts/setup/setup_collection_db.ps1",
+      "sha256": "1a7d4d311deb4e0b299db29d581570ae1362fdf4d4609d5979a751e4a76ab34c",
+      "size": 1366,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "scripts/test/build_pico_w.ps1",
+      "sha256": "99c6a3cd3980339c4e9c2b9f8ff2bf595ae1a60494645b614f3dbb50ae1bd2a3",
+      "size": 1058,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "scripts/test/measure_software_phase7.py",
+      "sha256": "ff7261b340ea0dfdd3918236ad2022c93a54ad6fb90654b59f04fa030201f42a",
+      "size": 9664,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "90b19fac479f70e04d30195712c137f9b6e7cf1a8b999d36a5905586cedce845",
+      "size": 609,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "tests/backend/test_system_phase7.py",
+      "sha256": "e9399b2c13a9ad0015efebd70238c5c7da98175ae1145495614c7f22d59c57b7",
+      "size": 7821,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "tests/backend/test_collection.py",
+      "sha256": "fd39ff9e3bc9c0ed957ebe7e5336ad95602d1eac7704a6e21161498e049ef5ba",
+      "size": 17268,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "tests/backend/test_collection_migration.py",
+      "sha256": "82e82579e45869e0edf5d536416f408cdd6ad0397703c58c0d5275c1e6f5f056",
+      "size": 6781,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "tests/firmware/test_pico_w.py",
+      "sha256": "133a9bdde1f4e8b7d3657af3eb23fb084405dd9cf4e608931a1118b798231865",
+      "size": 4026,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "dashboard/tests/monitoring.test.tsx",
+      "sha256": "758106c4b3a4420e37f7406d61ffb777821bea3b5f5e10b1a0adc312f17e222e",
+      "size": 13146,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "dashboard/tests/accepted-display.test.tsx",
+      "sha256": "33f2aae9ee2fa0f4fa3443d5c9ef97a3dcee1d3db6c6247f08e070c87aa47f3a",
+      "size": 2964,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "dashboard/src/services/monitoring.ts",
+      "sha256": "8f57611e8ab93855ec0b00a47e42f52d03fbe53ad6ea86db15e2fc1c0e739500",
+      "size": 4335,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "dashboard/src/services/alertSound.ts",
+      "sha256": "2d48ebc02fc64a424a8abe25d31e3cc90b1922153ece63536031f91654c49b56",
+      "size": 1803,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "dashboard/src/pages/DashboardPage.tsx",
+      "sha256": "6680b98ddd92c86ec3c7b402b8fe354766d20113ac22500425256994b5839265",
+      "size": 15051,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "dashboard/src/components/pressure/PressureMap.tsx",
+      "sha256": "5051e83156dd6b052acacf7b0b02bf6b04370bf4c0474cdbec8da32e197480aa",
+      "size": 4213,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "dashboard/src/components/AIAdvisory.tsx",
+      "sha256": "6e790df83efaaea467e3a2b56b0a85631464ff1a237ced06dadbaa7ff5aef28d",
+      "size": 1165,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/services/risk_engine.py",
+      "sha256": "83fd41727fbe47ae628f856d21c24d78202a04a1cc979bce85482d90e9f8dc09",
+      "size": 7274,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/services/telemetry_service.py",
+      "sha256": "e23dfcdecf2fde410a4fba6178ea81171d096b377d2aa75c5bcdd18732c5c45f",
+      "size": 8825,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/services/alert_service.py",
+      "sha256": "5766ab91629a93c279caccef0016049dcc67044c2f0339529b1d555e1a97f18c",
+      "size": 2750,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/services/ml_features.py",
+      "sha256": "a46a98b8285e582ba41bb516d288e8736f849468809cf44576f9e137baac08fd",
+      "size": 14811,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/services/ml_labels.py",
+      "sha256": "5d2d6fc9f263cf6a5750feb4a2cb85db4a4d29c556c36d28317d3051b58616d6",
+      "size": 2495,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/services/ml_inference.py",
+      "sha256": "0a61c997c1352678934e850cc360f23e2240684b12f2c7b458c09a98768c25be",
+      "size": 6416,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/services/ml_evaluation.py",
+      "sha256": "ede7b17a239f24b01b3c22b3295ab55963e83042c1b43ca83e9bc8a49da96698",
+      "size": 16314,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/services/ml_readiness.py",
+      "sha256": "89ac1a171f6b0e2795d51f6276f3e09f4af8cf764509d17c2d00ea5905f8bd4c",
+      "size": 14406,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/schemas/collection.py",
+      "sha256": "d326ff21b60cfca299ba7d477039d0764f0d29964f6de0a6e9546645935e6920",
+      "size": 9800,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "backend/app/api/v1/endpoints/telemetry.py",
+      "sha256": "a08bbf0723063c4f6c18061dc3d57e11d7363f41086bdaf66198af3d4c8eccd0",
+      "size": 7451,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/evidence_manifest.json",
+      "sha256": "b371d62f5e3dd982755f4d8d8005b922b1d10b332be4edb3aa67b125962f4dff",
+      "size": 1184,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/results.csv",
+      "sha256": "bb3e9f6c5a5681d8f7e3b283ad8e23878b0686ff6db10108ce1716c7d5c0522e",
+      "size": 2863,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/results.json",
+      "sha256": "563879de10dfbfd7ff1dcd589e95beef9af4553d3292711876dd67763ec6e66c",
+      "size": 4803,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/results.md",
+      "sha256": "fef8f0f0506daf86b9a86418d22316c75bc1c1ab8f0911eae53c581b628a8a87",
+      "size": 3309,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/software_display_details.json",
+      "sha256": "1ee37e10d72376b081193b6bf67fbbde33df50656306689c7138e0dba3258a20",
+      "size": 1357,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/software_timing_details.json",
+      "sha256": "f0d75238ff4bb2225b410bee960ace4f9cb6cefd96efdb90b9f38e9aaa67c603",
+      "size": 1202,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/summary/results.csv",
+      "sha256": "025cacfb182bf01b62caa820c75c3b3ca28aeeb5a3d04f3547ff88f5f8d28ba9",
+      "size": 3782,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/summary/results.json",
+      "sha256": "89544a5a233fd91554ace16c140a4cdec889e6eb64170b166a85d39545a3a8cf",
+      "size": 6259,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "docs/phase7_system_results/summary/results.md",
+      "sha256": "0427dae95d5eb680bc99490dacdf3f3926da93ad0b88160abf6f04fa90fab7ce",
+      "size": 4282,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/derived/phase4_pmd_four_regions/ATTRIBUTION.md",
+      "sha256": "52c73cab74392fca9e2d50af00fa519653d0bbab72f69032803f22f60e8ae560",
+      "size": 677,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/derived/phase4_pmd_four_regions/four_regions.csv",
+      "sha256": "bca0152b498a047682fd9aa7c2531b5eaeaa2551fb11cb60c5a3d2950beb591e",
+      "size": 42403,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/derived/phase4_pmd_four_regions/four_regions.jsonl",
+      "sha256": "d294a4f1b4b42e9cd81086cc73c374c65a0473941c3c10e59f689e147314a81b",
+      "size": 116217,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/derived/phase4_pmd_four_regions/manifest.json",
+      "sha256": "75a852993622ec37eba698c7ea355cec50f2cda70363d8f04103d3b38d05870b",
+      "size": 1738,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/ml/simulation_dataset.csv",
+      "sha256": "396cd8710ae41e328d3827baae8d234104de9f9d2a73bbe452074d7d0101b4c0",
+      "size": 406146,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/models/latest_evaluation.json",
+      "sha256": "1d00acba6deb5078605cc20b037fe037aecddf6718e93817123b5f2d07e6b129",
+      "size": 29340,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/models/latest_model.joblib",
+      "sha256": "abff181ca3dcaf8cac02fd2de3d47813e58a964ad7210613f3ac6fa1e0f2e8f2",
+      "size": 870103,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/public/physionet_pmd_1_0_0_sample/download_manifest.json",
+      "sha256": "9edf305ba86628961a07c1db9b29f01f990745680aa4dd44feaa38a1f8a77c30",
+      "size": 1305,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/public/physionet_pmd_1_0_0_sample/experiment-info.docx",
+      "sha256": "49c53e0ac6dad1b2a3f04d3758ec29875461bff6ed0b18adebc4c8abfe11f21a",
+      "size": 546762,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/public/physionet_pmd_1_0_0_sample/license.html",
+      "sha256": "9a6e5023ce705b12c77b00b2ca807e2a3b7d2902b7d6650e7bdd695a21b88a09",
+      "size": 35380,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/public/physionet_pmd_1_0_0_sample/SHA256SUMS.txt",
+      "sha256": "ef1511cd7dfde50b2c2438022ab486c264ad93e93263a63852a3a9884d086262",
+      "size": 71309,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/public/physionet_pmd_1_0_0_sample/experiment-i/S1/1.txt",
+      "sha256": "9b67bd23c0e07c4fba2100dff137dfe9045d18aa508f61a25ec6ef02433adf29",
+      "size": 434192,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/sqlite/alembic_ml_validation_20260822181020.db",
+      "sha256": "fbd12159395c8fe567a0f4c93d21c7fa3b03890c84f0335c745e7446d0574de7",
+      "size": 368640,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/sqlite/alembic_validation_20260822032103.db",
+      "sha256": "59a9de463f0be7254a44b2504252b79f9b7417cfde81a1cbf4c4c6593a4cca65",
+      "size": 331776,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/sqlite/battery_removal_validation.db",
+      "sha256": "a67a393abe2f00a2201cc73e31b8e66a24279bbc98a11027ce3a27a0c2d0e87b",
+      "size": 368640,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/sqlite/final_alembic_validation_20260822191528.db",
+      "sha256": "fbd12159395c8fe567a0f4c93d21c7fa3b03890c84f0335c745e7446d0574de7",
+      "size": 368640,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    },
+    {
+      "path": "data/sqlite/ulcers_shield.db",
+      "sha256": "96eaf40b4144f33eb3648012a6fc6d4795ede8eaf94497361a007eb64bf5e5b7",
+      "size": 2433024,
+      "role": "historical evidence or unchanged implementation; not a new physical result"
+    }
+  ],
+  "external_originals": [
+    {
+      "path": "C:/Users/moham/Desktop/LOs/G12_27_ Capstone.pdf",
+      "sha256": "85a26ed628bea1f2a3ee9fabf58c059a12c80c79b7534c2edd23ec48613569d6",
+      "size": 695367,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    },
+    {
+      "path": "C:/Users/moham/Desktop/LOs/S'26 Journal Guide.pdf",
+      "sha256": "20f993a7b1b04e016450a609df26cd9e589c8119970ff0d10ac10bfb3186be89",
+      "size": 4728694,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    },
+    {
+      "path": "C:/Users/moham/Desktop/LOs/Ulcers Shield Poster English.pdf",
+      "sha256": "4f5d3b0db17a367fdaee3330b4c6f4da6d394fffd6fd5e24c825a0eb24ddf2ca",
+      "size": 1391609,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    },
+    {
+      "path": "C:/Users/moham/Desktop/UlcersShieldRecovery/Phase7_20261007/ulcers_shield.db",
+      "sha256": "96eaf40b4144f33eb3648012a6fc6d4795ede8eaf94497361a007eb64bf5e5b7",
+      "size": 2433024,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    },
+    {
+      "path": "C:/Users/moham/Downloads/Capstone-Exhibition-Rubric-2023-2024.pdf",
+      "sha256": "b7f80ca351db7e0d67ca6d433686d6169806c095282bae8447ec0976fea71f3f",
+      "size": 528789,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    },
+    {
+      "path": "C:/Users/moham/Downloads/protofolio rubric.pdf",
+      "sha256": "b823d20fa39abec50bf232903acbef35d876a8b1b8c0b655acb89139efc59485",
+      "size": 826712,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    },
+    {
+      "path": "C:/Users/moham/Downloads/Ulcers_Shield_SIC26_PitchDeck_Filled.pptx",
+      "sha256": "ce160190ea3150ee5e7987220f964408f4e1e0ed78e42518274489411e9388f7",
+      "size": 44980,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    },
+    {
+      "path": "C:/Users/moham/Downloads/Ulcers_Shield_SIC26_PitchDeck.pptx",
+      "sha256": "daa286ac653be0a8d2a0a97b218d27997a6fa841efc3bc5dbf2dff5b548d2a78",
+      "size": 3272749,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    },
+    {
+      "path": "C:/Users/moham/Downloads/final ulcers sheild poster.pptx (140 x 120 cm).pptx",
+      "sha256": "6f6f2ae5570a41079678613809149164692edb98af42ab125c06734e1a72598d",
+      "size": 5620606,
+      "role": "external local original/reference or preserved incident copy; not portable"
+    }
+  ],
+  "allowed_existing_documentation_edits": [
+    "README.md",
+    "docs/architecture.md",
+    "docs/api.md",
+    "docs/requirements.md",
+    "docs/deployment.md",
+    "docs/testing.md",
+    "docs/database.md",
+    "docs/model_status.md",
+    "docs/development_roadmap.md",
+    "docs/decisions.md",
+    "docs/calibration.md",
+    "docs/dataset_preparation_phase4.md",
+    "docs/session_collection.md",
+    "docs/telemetry_contract_pico_w.md",
+    "firmware/pico_w/README.md",
+    "firmware/README.md",
+    "backend/README.md",
+    "dashboard/README.md",
+    "data/README.md",
+    "data/exports/README.md",
+    "data/sqlite/README.md"
+  ],
+  "calibration_document_original_prefix": {
+    "sha256": "4adbeedc083bd1820bbed921f3b18f775185570e262b8990c8e4ba6c132b8764",
+    "size": 2759
+  },
+  "missing_references": [
+    "Confirmed current-year exhibition/portfolio marking rubric",
+    "Teacher-approved ML rubric",
+    "Written school medical-scope eligibility approval",
+    "Actual team roster and member logbooks"
+  ],
+  "status": {
+    "phase7_software": "finished",
+    "phase6_final_training": "pending",
+    "eligible_hardware_sessions_per_class": 0,
+    "pico_w_sensing_calibration_wireless": "not physically verified",
+    "cloud_transfer": "not tested",
+    "database_recovery": "unresolved; no rows removed or restored; eleven prior metadata values unrecovered"
+  },
+  "recorded_paths_not_available": [
+    {
+      "path": "C:\\Users\\moham\\AppData\\Local\\Temp\\ulcs-phase7-preserved-kf2kgt0d\\ulcers_shield.db",
+      "role": "Phase 7 recorded duplicate path; unavailable before Phase 8 edits; not deleted by Phase 8"
+    }
+  ]
+}

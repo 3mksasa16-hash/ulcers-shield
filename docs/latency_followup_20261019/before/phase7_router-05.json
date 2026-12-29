@@ -1,0 +1,240 @@
+{
+  "run": "phase7_router-05",
+  "mode": "phase7_router",
+  "exit_code": 0,
+  "ready": {
+    "event": "ready",
+    "mode": "phase7_router",
+    "pid": 33432,
+    "temporary_database": "C:\\Users\\moham\\AppData\\Local\\Temp\\ulcs-latency-db-dwh7fcnu\\software.db",
+    "engine_database": "C:/Users/moham/AppData/Local/Temp/ulcs-latency-db-dwh7fcnu/software.db",
+    "framework_import_ms": 2116.863300005207,
+    "backend_import_ms": 858.8327000034042,
+    "explicit_schema_ms": 597.5322999875061,
+    "client_and_lifespan_ms": 66.04090001201257,
+    "worker_start_to_ready_ms": 3646.518699999433,
+    "heavy_modules_before_first_request": {
+      "joblib": false,
+      "numpy": false,
+      "scipy": false,
+      "sklearn": false
+    },
+    "readiness_scope": "TestClient context entered; no TCP server, model preload or authenticated login",
+    "process_launch_to_ready_signal_ms": 4132.350999978371
+  },
+  "result": {
+    "event": "result",
+    "mode": "phase7_router",
+    "pid": 33432,
+    "rows": [
+      {
+        "index": 0,
+        "cold_first_request": true,
+        "post_ms": 4105.2940000081435,
+        "get_ms": 23.776099988026544,
+        "pair_ms": 4129.07009999617,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 3869.63889998151
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": false
+      },
+      {
+        "index": 1,
+        "cold_first_request": false,
+        "post_ms": 94.99709997908212,
+        "get_ms": 10.638200008543208,
+        "pair_ms": 105.63529998762533,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 53.393399983178824
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      },
+      {
+        "index": 2,
+        "cold_first_request": false,
+        "post_ms": 85.4133999964688,
+        "get_ms": 11.862100014695898,
+        "pair_ms": 97.2755000111647,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 50.171000009868294
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      },
+      {
+        "index": 3,
+        "cold_first_request": false,
+        "post_ms": 75.69229998625815,
+        "get_ms": 11.61740001407452,
+        "pair_ms": 87.30970000033267,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 48.995899996953085
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      },
+      {
+        "index": 4,
+        "cold_first_request": false,
+        "post_ms": 137.24280000315048,
+        "get_ms": 10.592299979180098,
+        "pair_ms": 147.83509998233058,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 52.06919999909587
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      },
+      {
+        "index": 5,
+        "cold_first_request": false,
+        "post_ms": 69.37529999413528,
+        "get_ms": 9.487000002991408,
+        "pair_ms": 78.86229999712668,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 43.68380000232719
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      },
+      {
+        "index": 6,
+        "cold_first_request": false,
+        "post_ms": 69.19400001061149,
+        "get_ms": 10.244200006127357,
+        "pair_ms": 79.43820001673885,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 42.841299989959225
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      },
+      {
+        "index": 7,
+        "cold_first_request": false,
+        "post_ms": 76.72050001565367,
+        "get_ms": 11.850599985336885,
+        "pair_ms": 88.57110000099055,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 49.95640000561252
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      },
+      {
+        "index": 8,
+        "cold_first_request": false,
+        "post_ms": 100.65890001715161,
+        "get_ms": 9.9311999802012,
+        "pair_ms": 110.59009999735281,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 56.19269999442622
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      },
+      {
+        "index": 9,
+        "cold_first_request": false,
+        "post_ms": 69.298099988373,
+        "get_ms": 11.288900015642866,
+        "pair_ms": 80.58700000401586,
+        "artifact_inspections": [
+          {
+            "elapsed_ms": 44.57979998551309
+          }
+        ],
+        "post_status": 200,
+        "get_status": 200,
+        "correct": true,
+        "alert_correct": true,
+        "ai_status": "unavailable",
+        "within_2000_ms": true
+      }
+    ],
+    "heavy_modules_after_requests": {
+      "joblib": true,
+      "numpy": true,
+      "scipy": true,
+      "sklearn": true
+    },
+    "environment": {
+      "python": "3.11.15 (main, Jul 23 2026, 14:42:43) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\moham\\Desktop\\UlcersShield\\.venv311\\Scripts\\python.exe",
+      "os": "Windows-10-10.0.26200-SP0",
+      "machine": "AMD64",
+      "logical_cpu_count": 12,
+      "versions": {
+        "fastapi": "0.142.2",
+        "starlette": "1.7.0",
+        "httpx": "0.28.1",
+        "sqlalchemy": "2.1.1",
+        "pydantic": "2.13.5",
+        "joblib": "1.5.2",
+        "scikit-learn": "1.7.2",
+        "numpy": "2.4.6",
+        "scipy": "1.17.1"
+      }
+    },
+    "source": "software_simulation",
+    "physical_latency_measured": false,
+    "completed_utc": "2026-10-18T21:05:48.104688+00:00"
+  },
+  "process_total_ms": 9709.011900005862
+}

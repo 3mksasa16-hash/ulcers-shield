@@ -1,0 +1,1277 @@
+{
+  "stage": "before",
+  "limit_ms": 2000,
+  "planned_router_runs": 0,
+  "planned_application_runs": 3,
+  "requests_per_run": 10,
+  "cold_definition": "new independent Python interpreter and module cache; OS filesystem cache uncontrolled",
+  "all_runs_retained": true,
+  "records": [
+    {
+      "run": "application-01",
+      "mode": "application",
+      "exit_code": 0,
+      "ready": {
+        "event": "ready",
+        "mode": "application",
+        "pid": 35240,
+        "temporary_database": "C:\\Users\\moham\\AppData\\Local\\Temp\\ulcs-latency-db-gatsb1nu\\software.db",
+        "engine_database": "C:/Users/moham/AppData/Local/Temp/ulcs-latency-db-gatsb1nu/software.db",
+        "framework_import_ms": 1726.167400018312,
+        "backend_import_ms": 648.2482000137679,
+        "explicit_schema_ms": 0.000500003807246685,
+        "client_and_lifespan_ms": 654.1681999806315,
+        "worker_start_to_ready_ms": 3033.3841999818105,
+        "heavy_modules_before_first_request": {
+          "joblib": false,
+          "numpy": false,
+          "scipy": false,
+          "sklearn": false
+        },
+        "readiness_scope": "TestClient context entered; no TCP server, model preload or authenticated login",
+        "process_launch_to_ready_signal_ms": 3342.101099988213
+      },
+      "result": {
+        "event": "result",
+        "mode": "application",
+        "pid": 35240,
+        "rows": [
+          {
+            "index": 0,
+            "cold_first_request": true,
+            "post_ms": 3970.455700007733,
+            "get_ms": 15.439200011314824,
+            "pair_ms": 3985.894900019048,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 3822.8775000025053
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": false
+          },
+          {
+            "index": 1,
+            "cold_first_request": false,
+            "post_ms": 46.56970000360161,
+            "get_ms": 8.40059999609366,
+            "pair_ms": 54.97029999969527,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 23.75009999377653
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 2,
+            "cold_first_request": false,
+            "post_ms": 45.94950002501719,
+            "get_ms": 6.089899979997426,
+            "pair_ms": 52.03940000501461,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 24.850099987816066
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 3,
+            "cold_first_request": false,
+            "post_ms": 56.59579997882247,
+            "get_ms": 6.404100015060976,
+            "pair_ms": 62.999899993883446,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 33.95870001986623
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 4,
+            "cold_first_request": false,
+            "post_ms": 44.51589999371208,
+            "get_ms": 6.865000003017485,
+            "pair_ms": 51.38089999672957,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 23.37520002038218
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 5,
+            "cold_first_request": false,
+            "post_ms": 62.82709998777136,
+            "get_ms": 7.9963000025600195,
+            "pair_ms": 70.82339999033138,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 37.297300004865974
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 6,
+            "cold_first_request": false,
+            "post_ms": 53.51730002439581,
+            "get_ms": 8.17679997999221,
+            "pair_ms": 61.69410000438802,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 29.539799987105653
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 7,
+            "cold_first_request": false,
+            "post_ms": 63.294699997641146,
+            "get_ms": 9.168899996438995,
+            "pair_ms": 72.46359999408014,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 37.291500018909574
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 8,
+            "cold_first_request": false,
+            "post_ms": 58.14850001479499,
+            "get_ms": 8.275600004708394,
+            "pair_ms": 66.42410001950338,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 32.51250000903383
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 9,
+            "cold_first_request": false,
+            "post_ms": 50.78610000782646,
+            "get_ms": 7.8720999881625175,
+            "pair_ms": 58.65819999598898,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 26.562899991404265
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          }
+        ],
+        "heavy_modules_after_requests": {
+          "joblib": true,
+          "numpy": true,
+          "scipy": true,
+          "sklearn": true
+        },
+        "environment": {
+          "python": "3.11.15 (main, Jul 23 2026, 14:42:43) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "C:\\Users\\moham\\Desktop\\UlcersShield\\.venv311\\Scripts\\python.exe",
+          "os": "Windows-10-10.0.26200-SP0",
+          "machine": "AMD64",
+          "logical_cpu_count": 12,
+          "versions": {
+            "fastapi": "0.142.2",
+            "starlette": "1.7.0",
+            "httpx": "0.28.1",
+            "sqlalchemy": "2.1.1",
+            "pydantic": "2.13.5",
+            "joblib": "1.5.2",
+            "scikit-learn": "1.7.2",
+            "numpy": "2.4.6",
+            "scipy": "1.17.1"
+          }
+        },
+        "source": "software_simulation",
+        "physical_latency_measured": false,
+        "completed_utc": "2026-10-18T21:11:22.331067+00:00"
+      },
+      "streamed_rows": [
+        {
+          "index": 0,
+          "cold_first_request": true,
+          "post_ms": 3970.455700007733,
+          "get_ms": 15.439200011314824,
+          "pair_ms": 3985.894900019048,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 3822.8775000025053
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": false
+        },
+        {
+          "index": 1,
+          "cold_first_request": false,
+          "post_ms": 46.56970000360161,
+          "get_ms": 8.40059999609366,
+          "pair_ms": 54.97029999969527,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 23.75009999377653
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 2,
+          "cold_first_request": false,
+          "post_ms": 45.94950002501719,
+          "get_ms": 6.089899979997426,
+          "pair_ms": 52.03940000501461,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 24.850099987816066
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 3,
+          "cold_first_request": false,
+          "post_ms": 56.59579997882247,
+          "get_ms": 6.404100015060976,
+          "pair_ms": 62.999899993883446,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 33.95870001986623
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 4,
+          "cold_first_request": false,
+          "post_ms": 44.51589999371208,
+          "get_ms": 6.865000003017485,
+          "pair_ms": 51.38089999672957,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 23.37520002038218
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 5,
+          "cold_first_request": false,
+          "post_ms": 62.82709998777136,
+          "get_ms": 7.9963000025600195,
+          "pair_ms": 70.82339999033138,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 37.297300004865974
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 6,
+          "cold_first_request": false,
+          "post_ms": 53.51730002439581,
+          "get_ms": 8.17679997999221,
+          "pair_ms": 61.69410000438802,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 29.539799987105653
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 7,
+          "cold_first_request": false,
+          "post_ms": 63.294699997641146,
+          "get_ms": 9.168899996438995,
+          "pair_ms": 72.46359999408014,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 37.291500018909574
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 8,
+          "cold_first_request": false,
+          "post_ms": 58.14850001479499,
+          "get_ms": 8.275600004708394,
+          "pair_ms": 66.42410001950338,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 32.51250000903383
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 9,
+          "cold_first_request": false,
+          "post_ms": 50.78610000782646,
+          "get_ms": 7.8720999881625175,
+          "pair_ms": 58.65819999598898,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 26.562899991404265
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        }
+      ],
+      "process_total_ms": 8439.337799994973
+    },
+    {
+      "run": "application-02",
+      "mode": "application",
+      "exit_code": 0,
+      "ready": {
+        "event": "ready",
+        "mode": "application",
+        "pid": 25944,
+        "temporary_database": "C:\\Users\\moham\\AppData\\Local\\Temp\\ulcs-latency-db-yz1crz7e\\software.db",
+        "engine_database": "C:/Users/moham/AppData/Local/Temp/ulcs-latency-db-yz1crz7e/software.db",
+        "framework_import_ms": 1621.056799980579,
+        "backend_import_ms": 612.222900002962,
+        "explicit_schema_ms": 0.000500003807246685,
+        "client_and_lifespan_ms": 591.8556000106037,
+        "worker_start_to_ready_ms": 2829.637399991043,
+        "heavy_modules_before_first_request": {
+          "joblib": false,
+          "numpy": false,
+          "scipy": false,
+          "sklearn": false
+        },
+        "readiness_scope": "TestClient context entered; no TCP server, model preload or authenticated login",
+        "process_launch_to_ready_signal_ms": 3146.611300006043
+      },
+      "result": {
+        "event": "result",
+        "mode": "application",
+        "pid": 25944,
+        "rows": [
+          {
+            "index": 0,
+            "cold_first_request": true,
+            "post_ms": 2723.127300007036,
+            "get_ms": 14.582399977371097,
+            "pair_ms": 2737.709699984407,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 2574.4707999983802
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": false
+          },
+          {
+            "index": 1,
+            "cold_first_request": false,
+            "post_ms": 49.15850001270883,
+            "get_ms": 7.032699999399483,
+            "pair_ms": 56.19120001210831,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 26.489299983950332
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 2,
+            "cold_first_request": false,
+            "post_ms": 46.71700001927093,
+            "get_ms": 5.559999990509823,
+            "pair_ms": 52.27700000978075,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 24.236400000518188
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 3,
+            "cold_first_request": false,
+            "post_ms": 51.206600008299574,
+            "get_ms": 5.6198999809566885,
+            "pair_ms": 56.82649998925626,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 29.972399992402643
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 4,
+            "cold_first_request": false,
+            "post_ms": 53.583000000799075,
+            "get_ms": 6.190299987792969,
+            "pair_ms": 59.77329998859204,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 23.318199993809685
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 5,
+            "cold_first_request": false,
+            "post_ms": 45.232700009364635,
+            "get_ms": 6.6562999854795635,
+            "pair_ms": 51.8889999948442,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 24.5604999945499
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 6,
+            "cold_first_request": false,
+            "post_ms": 45.24350000428967,
+            "get_ms": 6.157299998449162,
+            "pair_ms": 51.40080000273883,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 23.54290001676418
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 7,
+            "cold_first_request": false,
+            "post_ms": 44.753900001524016,
+            "get_ms": 6.395800010068342,
+            "pair_ms": 51.14970001159236,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 25.368700007675216
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 8,
+            "cold_first_request": false,
+            "post_ms": 52.0193999982439,
+            "get_ms": 6.809400016209111,
+            "pair_ms": 58.82880001445301,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 26.976099994499236
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 9,
+            "cold_first_request": false,
+            "post_ms": 47.30159998871386,
+            "get_ms": 6.861500005470589,
+            "pair_ms": 54.16309999418445,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 27.18599999207072
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          }
+        ],
+        "heavy_modules_after_requests": {
+          "joblib": true,
+          "numpy": true,
+          "scipy": true,
+          "sklearn": true
+        },
+        "environment": {
+          "python": "3.11.15 (main, Jul 23 2026, 14:42:43) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "C:\\Users\\moham\\Desktop\\UlcersShield\\.venv311\\Scripts\\python.exe",
+          "os": "Windows-10-10.0.26200-SP0",
+          "machine": "AMD64",
+          "logical_cpu_count": 12,
+          "versions": {
+            "fastapi": "0.142.2",
+            "starlette": "1.7.0",
+            "httpx": "0.28.1",
+            "sqlalchemy": "2.1.1",
+            "pydantic": "2.13.5",
+            "joblib": "1.5.2",
+            "scikit-learn": "1.7.2",
+            "numpy": "2.4.6",
+            "scipy": "1.17.1"
+          }
+        },
+        "source": "software_simulation",
+        "physical_latency_measured": false,
+        "completed_utc": "2026-10-18T21:11:29.227197+00:00"
+      },
+      "streamed_rows": [
+        {
+          "index": 0,
+          "cold_first_request": true,
+          "post_ms": 2723.127300007036,
+          "get_ms": 14.582399977371097,
+          "pair_ms": 2737.709699984407,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 2574.4707999983802
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": false
+        },
+        {
+          "index": 1,
+          "cold_first_request": false,
+          "post_ms": 49.15850001270883,
+          "get_ms": 7.032699999399483,
+          "pair_ms": 56.19120001210831,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 26.489299983950332
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 2,
+          "cold_first_request": false,
+          "post_ms": 46.71700001927093,
+          "get_ms": 5.559999990509823,
+          "pair_ms": 52.27700000978075,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 24.236400000518188
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 3,
+          "cold_first_request": false,
+          "post_ms": 51.206600008299574,
+          "get_ms": 5.6198999809566885,
+          "pair_ms": 56.82649998925626,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 29.972399992402643
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 4,
+          "cold_first_request": false,
+          "post_ms": 53.583000000799075,
+          "get_ms": 6.190299987792969,
+          "pair_ms": 59.77329998859204,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 23.318199993809685
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 5,
+          "cold_first_request": false,
+          "post_ms": 45.232700009364635,
+          "get_ms": 6.6562999854795635,
+          "pair_ms": 51.8889999948442,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 24.5604999945499
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 6,
+          "cold_first_request": false,
+          "post_ms": 45.24350000428967,
+          "get_ms": 6.157299998449162,
+          "pair_ms": 51.40080000273883,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 23.54290001676418
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 7,
+          "cold_first_request": false,
+          "post_ms": 44.753900001524016,
+          "get_ms": 6.395800010068342,
+          "pair_ms": 51.14970001159236,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 25.368700007675216
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 8,
+          "cold_first_request": false,
+          "post_ms": 52.0193999982439,
+          "get_ms": 6.809400016209111,
+          "pair_ms": 58.82880001445301,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 26.976099994499236
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 9,
+          "cold_first_request": false,
+          "post_ms": 47.30159998871386,
+          "get_ms": 6.861500005470589,
+          "pair_ms": 54.16309999418445,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 27.18599999207072
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        }
+      ],
+      "process_total_ms": 6804.301600001054
+    },
+    {
+      "run": "application-03",
+      "mode": "application",
+      "exit_code": 0,
+      "ready": {
+        "event": "ready",
+        "mode": "application",
+        "pid": 24376,
+        "temporary_database": "C:\\Users\\moham\\AppData\\Local\\Temp\\ulcs-latency-db-3avkmt50\\software.db",
+        "engine_database": "C:/Users/moham/AppData/Local/Temp/ulcs-latency-db-3avkmt50/software.db",
+        "framework_import_ms": 1227.9488999920432,
+        "backend_import_ms": 528.3093999896664,
+        "explicit_schema_ms": 0.000400003045797348,
+        "client_and_lifespan_ms": 631.3236000132747,
+        "worker_start_to_ready_ms": 2391.1881999811158,
+        "heavy_modules_before_first_request": {
+          "joblib": false,
+          "numpy": false,
+          "scipy": false,
+          "sklearn": false
+        },
+        "readiness_scope": "TestClient context entered; no TCP server, model preload or authenticated login",
+        "process_launch_to_ready_signal_ms": 2688.740699988557
+      },
+      "result": {
+        "event": "result",
+        "mode": "application",
+        "pid": 24376,
+        "rows": [
+          {
+            "index": 0,
+            "cold_first_request": true,
+            "post_ms": 2715.0088000053074,
+            "get_ms": 14.35959999798797,
+            "pair_ms": 2729.3684000032954,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 2447.04329999513
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": false
+          },
+          {
+            "index": 1,
+            "cold_first_request": false,
+            "post_ms": 55.1277999766171,
+            "get_ms": 7.124299998395145,
+            "pair_ms": 62.25209997501224,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 29.262399999424815
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 2,
+            "cold_first_request": false,
+            "post_ms": 46.14799999399111,
+            "get_ms": 5.951099999947473,
+            "pair_ms": 52.09909999393858,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 26.09090000623837
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 3,
+            "cold_first_request": false,
+            "post_ms": 50.117600010707974,
+            "get_ms": 7.413599989376962,
+            "pair_ms": 57.53120000008494,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 29.03930001775734
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 4,
+            "cold_first_request": false,
+            "post_ms": 51.353099988773465,
+            "get_ms": 6.1341999971773475,
+            "pair_ms": 57.48729998595081,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 28.139400004874915
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 5,
+            "cold_first_request": false,
+            "post_ms": 54.20610000146553,
+            "get_ms": 6.869500008178875,
+            "pair_ms": 61.075600009644404,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 29.930699995020404
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 6,
+            "cold_first_request": false,
+            "post_ms": 46.60060000605881,
+            "get_ms": 6.757900002412498,
+            "pair_ms": 53.35850000847131,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 23.191000014776364
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 7,
+            "cold_first_request": false,
+            "post_ms": 51.1963999888394,
+            "get_ms": 7.322699995711446,
+            "pair_ms": 58.51909998455085,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 25.999700010288507
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 8,
+            "cold_first_request": false,
+            "post_ms": 52.07089998293668,
+            "get_ms": 6.699400022625923,
+            "pair_ms": 58.7703000055626,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 27.348499977961183
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          },
+          {
+            "index": 9,
+            "cold_first_request": false,
+            "post_ms": 55.00480000046082,
+            "get_ms": 5.363199976272881,
+            "pair_ms": 60.3679999767337,
+            "artifact_inspections": [
+              {
+                "elapsed_ms": 31.556300004012883
+              }
+            ],
+            "post_status": 200,
+            "get_status": 200,
+            "correct": true,
+            "alert_correct": true,
+            "ai_status": "unavailable",
+            "within_2000_ms": true
+          }
+        ],
+        "heavy_modules_after_requests": {
+          "joblib": true,
+          "numpy": true,
+          "scipy": true,
+          "sklearn": true
+        },
+        "environment": {
+          "python": "3.11.15 (main, Jul 23 2026, 14:42:43) [MSC v.1944 64 bit (AMD64)]",
+          "executable": "C:\\Users\\moham\\Desktop\\UlcersShield\\.venv311\\Scripts\\python.exe",
+          "os": "Windows-10-10.0.26200-SP0",
+          "machine": "AMD64",
+          "logical_cpu_count": 12,
+          "versions": {
+            "fastapi": "0.142.2",
+            "starlette": "1.7.0",
+            "httpx": "0.28.1",
+            "sqlalchemy": "2.1.1",
+            "pydantic": "2.13.5",
+            "joblib": "1.5.2",
+            "scikit-learn": "1.7.2",
+            "numpy": "2.4.6",
+            "scipy": "1.17.1"
+          }
+        },
+        "source": "software_simulation",
+        "physical_latency_measured": false,
+        "completed_utc": "2026-10-18T21:11:35.604234+00:00"
+      },
+      "streamed_rows": [
+        {
+          "index": 0,
+          "cold_first_request": true,
+          "post_ms": 2715.0088000053074,
+          "get_ms": 14.35959999798797,
+          "pair_ms": 2729.3684000032954,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 2447.04329999513
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": false
+        },
+        {
+          "index": 1,
+          "cold_first_request": false,
+          "post_ms": 55.1277999766171,
+          "get_ms": 7.124299998395145,
+          "pair_ms": 62.25209997501224,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 29.262399999424815
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 2,
+          "cold_first_request": false,
+          "post_ms": 46.14799999399111,
+          "get_ms": 5.951099999947473,
+          "pair_ms": 52.09909999393858,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 26.09090000623837
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 3,
+          "cold_first_request": false,
+          "post_ms": 50.117600010707974,
+          "get_ms": 7.413599989376962,
+          "pair_ms": 57.53120000008494,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 29.03930001775734
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 4,
+          "cold_first_request": false,
+          "post_ms": 51.353099988773465,
+          "get_ms": 6.1341999971773475,
+          "pair_ms": 57.48729998595081,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 28.139400004874915
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 5,
+          "cold_first_request": false,
+          "post_ms": 54.20610000146553,
+          "get_ms": 6.869500008178875,
+          "pair_ms": 61.075600009644404,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 29.930699995020404
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 6,
+          "cold_first_request": false,
+          "post_ms": 46.60060000605881,
+          "get_ms": 6.757900002412498,
+          "pair_ms": 53.35850000847131,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 23.191000014776364
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 7,
+          "cold_first_request": false,
+          "post_ms": 51.1963999888394,
+          "get_ms": 7.322699995711446,
+          "pair_ms": 58.51909998455085,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 25.999700010288507
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 8,
+          "cold_first_request": false,
+          "post_ms": 52.07089998293668,
+          "get_ms": 6.699400022625923,
+          "pair_ms": 58.7703000055626,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 27.348499977961183
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        },
+        {
+          "index": 9,
+          "cold_first_request": false,
+          "post_ms": 55.00480000046082,
+          "get_ms": 5.363199976272881,
+          "pair_ms": 60.3679999767337,
+          "artifact_inspections": [
+            {
+              "elapsed_ms": 31.556300004012883
+            }
+          ],
+          "post_status": 200,
+          "get_status": 200,
+          "correct": true,
+          "alert_correct": true,
+          "ai_status": "unavailable",
+          "within_2000_ms": true
+        }
+      ],
+      "process_total_ms": 6403.05600001011
+    }
+  ]
+}

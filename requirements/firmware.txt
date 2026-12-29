@@ -1,0 +1,2 @@
+Historical ESP32: Arduino, PlatformIO, ArduinoJson and platform support are managed through firmware/platformio.ini.
+Pico W: official MicroPython 1.29.0 RPI_PICO_W firmware; optional host mpy-cross is pinned in requirements/pico_w.txt. See firmware/pico_w/README.md. No ADC or GPIO configuration is selected.

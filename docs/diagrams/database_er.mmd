@@ -1,0 +1,24 @@
+﻿erDiagram
+    USERS ||--o{ ALERTS : acknowledges
+    USERS ||--o{ REPORTS : generates
+    USERS ||--o{ LOGS : creates
+
+    PATIENTS ||--o{ PATIENT_DEVICE_ASSIGNMENTS : has
+    DEVICES ||--o{ PATIENT_DEVICE_ASSIGNMENTS : assigned_through
+
+    PATIENTS ||--o{ SENSOR_READINGS : has
+    DEVICES ||--o{ SENSOR_READINGS : emits
+    PATIENT_DEVICE_ASSIGNMENTS ||--o{ SENSOR_READINGS : contextualizes
+
+    PATIENTS ||--o{ RISK_HISTORY : has
+    DEVICES ||--o{ RISK_HISTORY : computes
+    PATIENT_DEVICE_ASSIGNMENTS ||--o{ RISK_HISTORY : contextualizes
+
+    PATIENTS ||--o{ ALERTS : has
+    DEVICES ||--o{ ALERTS : raises
+    RISK_HISTORY ||--o{ ALERTS : triggers
+
+    DEVICES ||--o{ LOGS : emits
+
+    PATIENTS ||--o{ REPORTS : has
+    DEVICES ||--o{ REPORTS : included_in

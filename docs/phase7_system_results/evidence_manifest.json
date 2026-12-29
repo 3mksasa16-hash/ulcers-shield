@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-07",
+  "source": "software_simulation",
+  "no_hardware_measurements": true,
+  "original_api_result_retained": true,
+  "inputs": [
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase7_system_results\\results.json",
+      "sha256": "563879de10dfbfd7ff1dcd589e95beef9af4553d3292711876dd67763ec6e66c"
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase7_system_results\\software_display_details.json",
+      "sha256": "1ee37e10d72376b081193b6bf67fbbde33df50656306689c7138e0dba3258a20"
+    },
+    {
+      "path": "C:\\Users\\moham\\Desktop\\UlcersShield\\docs\\phase7_system_results\\software_timing_details.json",
+      "sha256": "f0d75238ff4bb2225b410bee960ace4f9cb6cefd96efdb90b9f38e9aaa67c603"
+    },
+    {
+      "path": "C:\\Users\\moham\\AppData\\Local\\Temp\\ulcs-phase7-snapshots-h4r76_86\\accepted_software_snapshots.json",
+      "sha256": "2134654f3fbd166487064121061d0c6c507e2f72efb5293b04660c28046db7ae"
+    }
+  ],
+  "summary_rows": 14,
+  "percentile_method": "sorted timings index floor(0.95*n), zero based, capped at n-1; conservative order statistic, cold request included"
+}
